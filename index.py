@@ -24,6 +24,11 @@ def projects():
     return render_template("projects.html")
 
 
+@app.route("/guess_it_privacy.html")
+def guess_it_privacy():
+    return render_template("guess_it_privacy.html")
+
+
 if __name__ == '__main__':
     app.run(debug=True)
 
